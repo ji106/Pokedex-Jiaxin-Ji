@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= tipoName %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+    <%- include("partials/header") %>
+    <main>
+        <h2>Pokémon Registrados</h2>
+        <section class="contenedor_pokemons">
+            <% if (pokemons.length > 0) { %>
+                <% pokemons.forEach(pokemon => { %>
+                    <article class="pokemon">
+                        <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>">
+                        <p><%= pokemon.numero %></p>
+                        <h4><%= pokemon.nombre %></h4>
+                    </article>
+                <% }) %>
+            <% } else { %>
+                <p>No hay Pokémon de este tipo.</p>
+            <% } %>
+        </section>
+    </main>
+    <%- include("partials/footer") %>
+</body>
+</html>

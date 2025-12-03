@@ -1,0 +1,14 @@
+<header>
+    <div class="header">
+        <h1>PokéDex</h1>
+        <p>Enciclopedia Pokémon Completa</p>
+    </div>
+</header>
+<nav>
+        <ul>
+            <li><a href="/">Todos</a></li>
+            <% categories.forEach(category => { %>
+            <li><a href="/category/<%= category %>"><%= category %></a></li>
+            <% }) %>
+        </ul>
+    </nav>

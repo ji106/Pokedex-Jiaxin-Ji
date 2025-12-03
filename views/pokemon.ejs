@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= post.nombre %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+</head>
+<body>
+    <%- include ("partials/header") %>
+    <main>
+        <section class="detalles">
+            <h2><%= post.nombre %></h2>
+            <p><%= post.numero %></p>
+            <p><%= post.tipo.join(", ") %></p>
+            <img src="<%= post.imagen %>" alt="<%= post.nombre %>">
+            <div><%= post.descripcion %></div>
+        </section>
+    </main>
+    <%- include ("partials/footer") %>
+</body>
+</html>

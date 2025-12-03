@@ -1,0 +1,107 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f1f1f1;
+}
+
+header {
+  background-image: url(https://images.pexels.com/photos/7708409/pexels-photo-7708409.jpeg);
+  background-size: cover;
+  background-position: center;
+  height: 12rem;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+
+
+  h1 {
+    font-size: 3rem;
+    margin: 0;
+  }
+
+  p {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+  }
+}
+
+nav {
+  background-color: rgb(56, 56, 182);
+  width: 100%;
+  margin: 0;
+
+  ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 1rem 0;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+}
+
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+
+  h2 {
+    text-align: center;
+  }
+}
+
+.contenedor, contenedor_pokemons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  justify-content: center;
+}
+
+.entrada {
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 5px rgb(117, 117, 117);
+
+  img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 1rem auto;
+  }
+}
+
+.pokemon {
+  text-align: center;
+
+  img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+}
+
+.detalles {
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: rgb(31, 31, 31);
+  color: white;
+}

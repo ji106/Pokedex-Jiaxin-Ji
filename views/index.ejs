@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <%- include ("partials/header") %>
+    <main>
+      <h2>Pokémon Registrados</h2>
+      <section class="contenedor">
+        <% posts.forEach(function(post) { %>
+          <article class="entrada">
+            <a href="/post/<%= post.id %>" target="_blank">
+              <img src="<%= post.imagen %>" alt="<%= post.title %>" />
+              <p><%= post.numero %></p>
+              <h4><%= post.nombre %></h4>
+            </a>
+          </article>
+        <% }); %>
+      </section>
+    </main>
+    <%- include ("partials/footer") %>
+  </body>
+</html>
